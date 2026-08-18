@@ -7,7 +7,7 @@ import {
 } from "react-router-dom";
 
 import Home from "./components/pages/Home";
-import Products from "./components/pages/Products";
+import Products from "./components/pages/products";
 import ProductDetails from "./ProductDetails";
 import Cart from "./Cart";
 import Checkout from "./components/pages/Checkout";
